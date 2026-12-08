@@ -1,0 +1,13 @@
+
+:8080 {
+    route {
+        @service_worker path /service-worker.js
+        handle @service_worker {
+            header Service-Worker-Allowed "/"
+            rewrite * /app/static/service-worker.js
+            reverse_proxy localhost:8501
+        }
+
+        reverse_proxy localhost:8501
+    }
+}

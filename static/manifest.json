@@ -1,0 +1,41 @@
+
+{
+  "name": "Organizador de Esmaltes",
+  "short_name": "Meus Esmaltes",
+  "description": "Organize sua coleção de esmaltes, crie listas de desejos e sorteie suas cores favoritas.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFF0F5",
+  "theme_color": "#FFB6C1",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/app/static/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app/static/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/app/static/screenshots/desktop.png",
+      "sizes": "1365x768",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Tela inicial no computador"
+    },
+    {
+      "src": "/app/static/screenshots/mobile.png",
+      "sizes": "540x960",
+      "type": "image/png",
+      "label": "Tela inicial no celular"
+    }
+  ]
+}

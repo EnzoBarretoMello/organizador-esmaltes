@@ -1,0 +1,26 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
+
+# Configurações privadas
+.env
+.streamlit/secrets.toml
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos enviados pelos usuários
+uploads/*
+!uploads/.gitkeep
